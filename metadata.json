@@ -1,0 +1,6 @@
+{
+  "name": "Pharma Business Intelligence & Stock Manager",
+  "description": "Offline-ready Pharma Stockist Management and Business Intelligence workstation for tracking primary billing, secondary sales, liquidation, closing stock, orders, and FIFO stock ageing in INR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
